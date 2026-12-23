@@ -35,22 +35,21 @@ The pictures show what people bring to a colorizer: families, children, shop fro
 
 ## Use it
 
-```bash
-git clone https://github.com/colorize-photos/color-film-1940s
-pip install datasets pillow
-```
+Browse all 60 pairs in the [viewer on Hugging Face](https://huggingface.co/datasets/colorize-photos/color-film-1940s), or load them from there:
 
 ```python
 from datasets import load_dataset
 
-photos = load_dataset("./color-film-1940s", split="test")
+photos = load_dataset("colorize-photos/color-film-1940s", split="test")
 photos[0]["gray"]    # what your model gets
 photos[0]["image"]   # the color film
 ```
 
-To score a model, save one colorized picture per photo under the same name as the file in `gray/`, then run:
+To score a model, clone this repository and point the script at a folder with one colorized picture per photo, named like the file in `gray/`:
 
 ```bash
+git clone https://github.com/colorize-photos/color-film-1940s
+cd color-film-1940s
 python evaluate.py my-results/
 ```
 
