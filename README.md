@@ -72,7 +72,7 @@ The script needs only Pillow and NumPy.
 | Gray copy, left as it is | 15.0 | 0.00 | 0.4 |
 | The same light brown tint on every photo | 12.3 | 0.82 | 0.1 |
 
-The last two rows use no AI. They show what a useful model has to beat.
+The last two rows use no AI. They show what a useful model has to beat. The brown tint is the average color of the 60 film photos, so it has seen the answers; no model has.
 
 ![Three photos: the gray copy on the left, the colors DDColor chose in the middle, the color film on the right](docs/ddcolor.jpg)
 
