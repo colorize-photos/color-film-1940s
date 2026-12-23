@@ -64,14 +64,29 @@ The script needs only Pillow and NumPy.
 | Strength | How colorful the result is next to the film: below 1 is duller, above 1 is stronger | 1 |
 | Lightness | Mean change in L\*; a colorizer should not repaint the photo | 0 |
 
-Two baselines that use no AI, so you know what a useful model has to beat:
+## Scores so far
 
-| Baseline | Color error | Strength | Lightness |
+| Model | Color error | Strength | Lightness |
 | --- | --- | --- | --- |
+| DDColor (large) | 14.6 | 1.21 | 0.5 |
 | Gray copy, left as it is | 15.0 | 0.00 | 0.4 |
 | The same light brown tint on every photo | 12.3 | 0.82 | 0.1 |
 
-**Read the color error with care.** Tinting every photo the same brown already beats leaving it gray, and a cautious model that keeps everything pale can beat one that paints a convincing dress in the wrong red. Always report the strength next to the error, and look at the pictures.
+The last two rows use no AI. They show what a useful model has to beat.
+
+![Three photos: the gray copy on the left, the colors DDColor chose in the middle, the color film on the right](docs/ddcolor.jpg)
+
+DDColor is closer to the film than the gray copy on 32 of 60 photos, and the flat brown tint has a lower error than both. The pictures show why:
+
+- **The guesses are often wrong for anything people paint or dye.** A gray-green house comes out orange and a pink dress comes out blue. Skin and blue sky usually look right.
+- **DDColor paints strong colors,** on average 1.2 times as colorful as the film. A strong wrong color costs more than no color.
+- **The film itself leans yellow or brown** in 49 of the 60 photos, and a flat tint copies that for free.
+
+So a lower color error does not always mean a better picture. Always report the strength next to the error, and look at the photos.
+
+How it was run: [`piddnad/ddcolor`](https://replicate.com/piddnad/ddcolor) on Replicate, version `ca494ba1`, `model_size` set to `large`, the files in `gray/` as input, no retouching, December 2026. The score of every photo is in [`results/ddcolor.json`](results/ddcolor.json). DDColor is also the model behind our own colorizer.
+
+Tested another model? Open an issue with the file that `python evaluate.py my-results/ --json scores.json` writes, and we will add it to the table.
 
 ## What is in it
 

@@ -1,0 +1,362 @@
+{
+ "1a33841": {
+  "category": "group",
+  "color_error": 11.392,
+  "color_strength": 1.244,
+  "lightness_change": 0.193
+ },
+ "1a33854": {
+  "category": "group",
+  "color_error": 18.897,
+  "color_strength": 2.325,
+  "lightness_change": 0.578
+ },
+ "1a33861": {
+  "category": "group",
+  "color_error": 23.933,
+  "color_strength": 2.27,
+  "lightness_change": 0.471
+ },
+ "1a34030": {
+  "category": "group",
+  "color_error": 19.168,
+  "color_strength": 0.691,
+  "lightness_change": 0.6
+ },
+ "1a34105": {
+  "category": "group",
+  "color_error": 14.679,
+  "color_strength": 0.614,
+  "lightness_change": 0.567
+ },
+ "1a34126": {
+  "category": "group",
+  "color_error": 11.961,
+  "color_strength": 1.066,
+  "lightness_change": 0.413
+ },
+ "1a34140": {
+  "category": "group",
+  "color_error": 18.617,
+  "color_strength": 0.568,
+  "lightness_change": 0.38
+ },
+ "1a34146": {
+  "category": "group",
+  "color_error": 18.404,
+  "color_strength": 0.541,
+  "lightness_change": 0.646
+ },
+ "1a34151": {
+  "category": "group",
+  "color_error": 22.265,
+  "color_strength": 0.763,
+  "lightness_change": 0.457
+ },
+ "1a34169": {
+  "category": "group",
+  "color_error": 23.552,
+  "color_strength": 0.589,
+  "lightness_change": 0.599
+ },
+ "1a34254": {
+  "category": "group",
+  "color_error": 12.639,
+  "color_strength": 2.141,
+  "lightness_change": 0.244
+ },
+ "1a34264": {
+  "category": "group",
+  "color_error": 9.462,
+  "color_strength": 1.255,
+  "lightness_change": 0.756
+ },
+ "1a34354": {
+  "category": "group",
+  "color_error": 15.613,
+  "color_strength": 0.733,
+  "lightness_change": 0.372
+ },
+ "1a34419": {
+  "category": "group",
+  "color_error": 13.699,
+  "color_strength": 1.18,
+  "lightness_change": 0.274
+ },
+ "1a35006": {
+  "category": "group",
+  "color_error": 10.27,
+  "color_strength": 1.231,
+  "lightness_change": 0.323
+ },
+ "lccn2017877653": {
+  "category": "group",
+  "color_error": 10.273,
+  "color_strength": 1.182,
+  "lightness_change": 0.239
+ },
+ "1a33845": {
+  "category": "land",
+  "color_error": 18.988,
+  "color_strength": 0.905,
+  "lightness_change": 0.538
+ },
+ "1a33956": {
+  "category": "land",
+  "color_error": 20.343,
+  "color_strength": 1.57,
+  "lightness_change": 0.761
+ },
+ "1a34099": {
+  "category": "land",
+  "color_error": 10.901,
+  "color_strength": 1.134,
+  "lightness_change": 0.235
+ },
+ "1a34102": {
+  "category": "land",
+  "color_error": 14.08,
+  "color_strength": 1.444,
+  "lightness_change": 0.265
+ },
+ "1a34158": {
+  "category": "land",
+  "color_error": 13.628,
+  "color_strength": 1.423,
+  "lightness_change": 0.461
+ },
+ "1a34219": {
+  "category": "land",
+  "color_error": 13.076,
+  "color_strength": 2.039,
+  "lightness_change": 0.192
+ },
+ "1a34370": {
+  "category": "land",
+  "color_error": 15.264,
+  "color_strength": 0.608,
+  "lightness_change": 0.605
+ },
+ "1a34440": {
+  "category": "land",
+  "color_error": 11.779,
+  "color_strength": 1.676,
+  "lightness_change": 0.803
+ },
+ "1a35019": {
+  "category": "land",
+  "color_error": 10.523,
+  "color_strength": 1.418,
+  "lightness_change": 0.434
+ },
+ "1a35023": {
+  "category": "land",
+  "color_error": 12.398,
+  "color_strength": 1.087,
+  "lightness_change": 0.266
+ },
+ "1a34096": {
+  "category": "portrait",
+  "color_error": 11.645,
+  "color_strength": 1.432,
+  "lightness_change": 0.207
+ },
+ "1a34100": {
+  "category": "portrait",
+  "color_error": 9.604,
+  "color_strength": 0.669,
+  "lightness_change": 0.468
+ },
+ "1a34106": {
+  "category": "portrait",
+  "color_error": 15.357,
+  "color_strength": 1.46,
+  "lightness_change": 0.452
+ },
+ "1a34110": {
+  "category": "portrait",
+  "color_error": 20.962,
+  "color_strength": 0.605,
+  "lightness_change": 0.71
+ },
+ "1a34118": {
+  "category": "portrait",
+  "color_error": 14.282,
+  "color_strength": 0.593,
+  "lightness_change": 0.459
+ },
+ "1a34122": {
+  "category": "portrait",
+  "color_error": 12.341,
+  "color_strength": 1.684,
+  "lightness_change": 0.459
+ },
+ "1a34129": {
+  "category": "portrait",
+  "color_error": 13.469,
+  "color_strength": 0.819,
+  "lightness_change": 0.445
+ },
+ "1a34130": {
+  "category": "portrait",
+  "color_error": 11.735,
+  "color_strength": 0.992,
+  "lightness_change": 0.543
+ },
+ "1a34168": {
+  "category": "portrait",
+  "color_error": 10.539,
+  "color_strength": 0.996,
+  "lightness_change": 0.368
+ },
+ "1a34170": {
+  "category": "portrait",
+  "color_error": 19.784,
+  "color_strength": 0.628,
+  "lightness_change": 0.406
+ },
+ "1a34259": {
+  "category": "portrait",
+  "color_error": 13.401,
+  "color_strength": 1.296,
+  "lightness_change": 0.289
+ },
+ "1a34263": {
+  "category": "portrait",
+  "color_error": 7.095,
+  "color_strength": 1.076,
+  "lightness_change": 0.849
+ },
+ "1a34265": {
+  "category": "portrait",
+  "color_error": 10.518,
+  "color_strength": 0.97,
+  "lightness_change": 0.757
+ },
+ "1a35022": {
+  "category": "portrait",
+  "color_error": 12.438,
+  "color_strength": 0.907,
+  "lightness_change": 0.995
+ },
+ "1a33849": {
+  "category": "street",
+  "color_error": 11.031,
+  "color_strength": 3.626,
+  "lightness_change": 0.167
+ },
+ "1a33910": {
+  "category": "street",
+  "color_error": 24.753,
+  "color_strength": 0.573,
+  "lightness_change": 1.047
+ },
+ "1a33912": {
+  "category": "street",
+  "color_error": 13.867,
+  "color_strength": 1.522,
+  "lightness_change": 0.276
+ },
+ "1a33934": {
+  "category": "street",
+  "color_error": 16.011,
+  "color_strength": 0.719,
+  "lightness_change": 0.412
+ },
+ "1a33988": {
+  "category": "street",
+  "color_error": 15.681,
+  "color_strength": 0.946,
+  "lightness_change": 0.561
+ },
+ "1a33999": {
+  "category": "street",
+  "color_error": 12.197,
+  "color_strength": 1.101,
+  "lightness_change": 0.549
+ },
+ "1a34066": {
+  "category": "street",
+  "color_error": 11.95,
+  "color_strength": 2.173,
+  "lightness_change": 0.315
+ },
+ "1a34107": {
+  "category": "street",
+  "color_error": 14.36,
+  "color_strength": 0.895,
+  "lightness_change": 0.513
+ },
+ "1a34123": {
+  "category": "street",
+  "color_error": 11.793,
+  "color_strength": 0.656,
+  "lightness_change": 0.352
+ },
+ "1a34148": {
+  "category": "street",
+  "color_error": 17.032,
+  "color_strength": 0.999,
+  "lightness_change": 0.229
+ },
+ "1a34207": {
+  "category": "street",
+  "color_error": 17.926,
+  "color_strength": 2.378,
+  "lightness_change": 0.436
+ },
+ "1a34274": {
+  "category": "street",
+  "color_error": 17.433,
+  "color_strength": 0.857,
+  "lightness_change": 0.458
+ },
+ "1a34277": {
+  "category": "street",
+  "color_error": 16.553,
+  "color_strength": 1.323,
+  "lightness_change": 1.212
+ },
+ "1a34304": {
+  "category": "street",
+  "color_error": 14.411,
+  "color_strength": 0.842,
+  "lightness_change": 0.31
+ },
+ "1a35003": {
+  "category": "street",
+  "color_error": 12.81,
+  "color_strength": 0.969,
+  "lightness_change": 0.606
+ },
+ "1a35027": {
+  "category": "street",
+  "color_error": 12.03,
+  "color_strength": 1.444,
+  "lightness_change": 0.2
+ },
+ "1a34164": {
+  "category": "things",
+  "color_error": 9.249,
+  "color_strength": 0.802,
+  "lightness_change": 0.328
+ },
+ "1a34409": {
+  "category": "things",
+  "color_error": 18.784,
+  "color_strength": 2.569,
+  "lightness_change": 0.283
+ },
+ "1a34448": {
+  "category": "things",
+  "color_error": 13.155,
+  "color_strength": 1.036,
+  "lightness_change": 0.848
+ },
+ "1a35476": {
+  "category": "things",
+  "color_error": 15.249,
+  "color_strength": 1.485,
+  "lightness_change": 0.622
+ }
+}
