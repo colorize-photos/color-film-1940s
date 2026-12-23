@@ -35,10 +35,15 @@ The pictures show what people bring to a colorizer: families, children, shop fro
 
 ## Use it
 
+```bash
+git clone https://github.com/colorize-photos/color-film-1940s
+pip install datasets pillow
+```
+
 ```python
 from datasets import load_dataset
 
-photos = load_dataset("colorize-photos/color-film-1940s", split="test")
+photos = load_dataset("./color-film-1940s", split="test")
 photos[0]["gray"]    # what your model gets
 photos[0]["image"]   # the color film
 ```
