@@ -8,6 +8,7 @@ language:
 task_categories:
   - image-to-image
 tags:
+  - colorization
   - image-colorization
   - photo-restoration
   - old-photos
@@ -105,6 +106,8 @@ Tested another model? Open an issue with the file that `python evaluate.py my-re
 | `id` | The Library of Congress number of the photo, such as `1a34169` |
 | `category` | `portrait`, `group`, `street`, `land` or `things` |
 | `title`, `photographer`, `year` | From the archive's description |
+| `width`, `height` | Size of both files in pixels |
+| `rights` | The rights statement on the source page |
 | `source` | The page the scan was taken from |
 
 ## How it was made
@@ -124,6 +127,17 @@ Tested another model? Open an issue with the file that `python evaluate.py my-re
 ## Rights
 
 Every photo here is marked as public domain on Wikimedia Commons, on the page linked in `source`. The Library of Congress lists [no known restrictions on publication for most images](https://www.loc.gov/pictures/item/93845501/) of this collection. The people in the photos may still have rights of their own, so think before you use a face in advertising. `evaluate.py` is free to use under the MIT license.
+
+## Cite it
+
+```bibtex
+@misc{colorizephotos2026colorfilm,
+  title  = {Color Film 1939--1943: a colorization test set with real answers},
+  author = {{Colorize Photos}},
+  year   = {2026},
+  url    = {https://huggingface.co/datasets/colorize-photos/color-film-1940s}
+}
+```
 
 ## Credits
 
